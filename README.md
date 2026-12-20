@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,100:1e3a5f&height=170&text=Srujan%20Prabhu%20I&fontSize=46&fontColor=e6edf3&fontAlignY=40&desc=Java%20Backend%20Engineering%20%C2%B7%20AI%2FML%20Research&descSize=16&descAlignY=65" width="100%" alt="Srujan Prabhu I — Java Backend Engineering · AI/ML Research" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,100:1e3a5f&height=170&text=Srujan%20Prabhu%20I&fontSize=46&fontColor=e6edf3&fontAlignY=40&desc=Go%20Backend%20Engineering%20%C2%B7%20DSA%20in%20Java&descSize=16&descAlignY=65" width="100%" alt="Srujan Prabhu I — Go Backend Engineering · DSA in Java" />
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>Computer Science student focused on Java backend engineering,<br/>building practical software systems and exploring AI/ML research.</b>
+  <b>Computer Science student focused on Go backend engineering and DSA in Java,<br/>building practical software systems and strengthening computer science fundamentals.</b>
 </p>
 
 ---
@@ -17,28 +17,26 @@
 ## About Me
 
 - 3rd-year **B.Tech in Computer Science (Data Science)** at **Geethanjali College of Engineering and Technology**, Hyderabad.
-- Working toward becoming a **backend engineer**. **Java** is my primary language.
+- Working toward becoming a **backend engineer**. I'm learning **Go for backend development** and use **Java for DSA and OOP/LLD**.
 - I care about building **reliable, scalable, production-quality** systems: clean APIs, solid data models, and the design decisions behind them.
-- Alongside that, I explore **AI/ML research**: multimodal learning, self-supervised learning, and world models (JEPA).
+- I also explore **AI/ML research**, including multimodal learning and world models (JEPA).
 - Looking for **software engineering and backend engineering internships**.
 
 ## Current Focus
 
 | Area | What I'm working on |
 | :--- | :--- |
-| **Java & Spring Boot** | Building REST APIs and learning the Spring ecosystem in depth |
-| **Databases** | PostgreSQL, schema design, SQL and JDBC |
-| **DSA** | Regular problem-solving practice |
-| **System Design** | Fundamentals of scalable and distributed systems |
-| **Research** | SYNTH, a JEPA-based multimodal world model (in progress) |
-| **Coursework** | OSSU Data Science curriculum |
+| **Go & backend engineering** | Learning Go and applying it to backend concepts and projects |
+| **DSA in Java** | Following a structured plan: problem-solving, re-solves, and weekly contests |
+| **Backend systems** | APIs, databases, networking, concurrency, and reliability |
+| **Flagship project** | Planning one Go service to grow in stages, from an API with PostgreSQL to distributed-system components |
 
 ## Technical Skills
 
 | | Stack | Notes |
 | :--- | :--- | :--- |
-| **Backend** <br/><sub>primary focus</sub> | <img src="https://skillicons.dev/icons?i=java,spring,postgres,supabase&theme=dark" height="40" alt="Java, Spring Boot, PostgreSQL, Supabase" /> | Java · Spring Boot · PostgreSQL · Supabase · REST APIs · JDBC |
-| **Languages** | <img src="https://skillicons.dev/icons?i=java,python,c&theme=dark" height="40" alt="Java, Python, C" /> | Java (primary) · Python · C · SQL |
+| **Backend** <br/><sub>current learning focus</sub> | <img src="https://skillicons.dev/icons?i=go,postgres&theme=dark" height="40" alt="Go and PostgreSQL" /> | Go (learning) · HTTP/REST · PostgreSQL (planned project stack); Redis, Kafka, gRPC, and Docker later in the roadmap |
+| **Languages** | <img src="https://skillicons.dev/icons?i=go,java,python,c&theme=dark" height="40" alt="Go, Java, Python, C" /> | Go (learning for backend) · Java (DSA and OOP/LLD) · Python · C · SQL |
 | **Frontend** <br/><sub>used in my projects</sub> | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" height="40" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS" /> | HTML · CSS · JavaScript · TypeScript · React · Next.js · Tailwind CSS |
 | **AI / ML** <br/><sub>exploring & research</sub> | <img src="https://skillicons.dev/icons?i=python&theme=dark" height="40" alt="Python" /> | Machine Learning · Data Science · LLM API integration (Groq) · Multimodal learning · JEPA research |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,linux,vercel&theme=dark" height="40" alt="Git, GitHub, Linux, Vercel" /> | Git · GitHub · Linux · pgAdmin · Vercel · Jupyter Notebook |
@@ -97,9 +95,9 @@ The goal is to learn how training load, wellness data, and wearable signals rela
 - Java Certificate, Scaler
 
 **In progress**
-- OSSU Data Science Curriculum
-- Java & Spring Boot: backend engineering preparation
-- Data Structures & Algorithms practice
+- Go language: Go Handbook, followed by *Effective Go*
+- Backend concepts: Backend Engineering Handbook, implemented in Go
+- Data Structures & Algorithms in Java
 
 ## GitHub Statistics
 
@@ -120,4 +118,4 @@ The goal is to learn how training load, wellness data, and wearable signals rela
   <a href="mailto:i.srujanprabhu@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-I'm open to conversations about **backend engineering internships**, Java and Spring Boot, and AI/ML research.
+I'm open to conversations about **backend engineering internships**, Go, and building reliable software systems.
