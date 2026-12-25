@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,100:1e3a5f&height=170&text=Srujan%20Prabhu%20I&fontSize=46&fontColor=e6edf3&fontAlignY=40&desc=Go%20Backend%20Engineering%20%C2%B7%20DSA%20in%20Java&descSize=16&descAlignY=65" width="100%" alt="Srujan Prabhu I — Go Backend Engineering · DSA in Java" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,100:1e3a5f&height=170&text=Srujan%20Prabhu%20I&fontSize=46&fontColor=e6edf3&fontAlignY=40&desc=Backend%20Engineering%20and%20DSA%20in%20Go&descSize=16&descAlignY=65" width="100%" alt="Srujan Prabhu I — Backend Engineering and DSA in Go" />
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>Computer Science student focused on Go backend engineering and DSA in Java,<br/>building practical software systems and strengthening computer science fundamentals.</b>
+  <b>Computer Science student focused on backend engineering in Go,<br/>building practical software systems and strengthening computer science fundamentals.</b>
 </p>
 
 ---
@@ -17,26 +17,26 @@
 ## About Me
 
 - 3rd-year **B.Tech in Computer Science (Data Science)** at **Geethanjali College of Engineering and Technology**, Hyderabad.
-- Working toward becoming a **backend engineer**. I'm learning **Go for backend development** and use **Java for DSA and OOP/LLD**.
+- Working toward becoming a **backend engineer**. I'm learning **Go** and using it for everything: backend projects, DSA and low-level design.
 - I care about building **reliable, scalable, production-quality** systems: clean APIs, solid data models, and the design decisions behind them.
-- I also explore **AI/ML research**, including multimodal learning and world models (JEPA).
+- I'm also a co-author on **AI/ML research** that tests a self-supervised model (JEPA) for forecasting athlete wellness.
 - Looking for **software engineering and backend engineering internships**.
 
 ## Current Focus
 
 | Area | What I'm working on |
 | :--- | :--- |
-| **Go & backend engineering** | Learning Go and applying it to backend concepts and projects |
-| **DSA in Java** | Following a structured plan: problem-solving, re-solves, and weekly contests |
+| **Go** | Learning the language in depth and applying it to backend concepts and projects |
+| **DSA in Go** | Following a structured plan: problem-solving, re-solves, and contests |
 | **Backend systems** | APIs, databases, networking, concurrency, and reliability |
-| **Flagship project** | Planning one Go service to grow in stages, from an API with PostgreSQL to distributed-system components |
+| **Flagship project** <br/><sub>planned</sub> | A webhook delivery platform in Go: accepts events, saves them in PostgreSQL, and keeps retrying until each one is delivered, even after crashes |
 
 ## Technical Skills
 
 | | Stack | Notes |
 | :--- | :--- | :--- |
-| **Backend** <br/><sub>current learning focus</sub> | <img src="https://skillicons.dev/icons?i=go,postgres&theme=dark" height="40" alt="Go and PostgreSQL" /> | Go (learning) · HTTP/REST · PostgreSQL (planned project stack); Redis, Kafka, gRPC, and Docker later in the roadmap |
-| **Languages** | <img src="https://skillicons.dev/icons?i=go,java,python,c&theme=dark" height="40" alt="Go, Java, Python, C" /> | Go (learning for backend) · Java (DSA and OOP/LLD) · Python · C · SQL |
+| **Backend** <br/><sub>current learning focus</sub> | <img src="https://skillicons.dev/icons?i=go,postgres&theme=dark" height="40" alt="Go and PostgreSQL" /> | Go (learning) · HTTP/REST · PostgreSQL (planned project stack); Redis and Docker later in the roadmap |
+| **Languages** | <img src="https://skillicons.dev/icons?i=go,java,python,c&theme=dark" height="40" alt="Go, Java, Python, C" /> | Go (main language, learning) · Java · Python · C · SQL |
 | **Frontend** <br/><sub>used in my projects</sub> | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" height="40" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS" /> | HTML · CSS · JavaScript · TypeScript · React · Next.js · Tailwind CSS |
 | **AI / ML** <br/><sub>exploring & research</sub> | <img src="https://skillicons.dev/icons?i=python&theme=dark" height="40" alt="Python" /> | Machine Learning · Data Science · LLM API integration (Groq) · Multimodal learning · JEPA research |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,linux,vercel&theme=dark" height="40" alt="Git, GitHub, Linux, Vercel" /> | Git · GitHub · Linux · pgAdmin · Vercel · Jupyter Notebook |
@@ -72,13 +72,22 @@
 
 [Repository](https://github.com/Srujan-Prabhu-I/gigshield) · [Live Demo](https://gigshield-six.vercel.app)
 
-### SYNTH &nbsp;<sub><img src="https://img.shields.io/badge/research-in%20progress-d29922?style=flat-square" alt="Research in progress" /></sub>
-**A multimodal, longitudinal world model for athlete performance**, using a **Joint Embedding Predictive Architecture (JEPA)**.
+### Athlete Wellness Forecasting &nbsp;<sub><img src="https://img.shields.io/badge/research-manuscript%20submitted-1e3a5f?style=flat-square" alt="Research: manuscript submitted" /></sub>
+**Can a learned model forecast how an athlete will feel tomorrow better than a simple personal baseline?** Research with a team at my college and Elsheph Systems, earlier called **SYNTH**.
 
-The goal is to learn how training load, wellness data, and wearable signals relate to an athlete's future state.
+> *Multimodal Athlete Wellness Forecasting Using a Joint-Embedding Predictive Architecture: A Temporal Evaluation Against Personal and Machine Learning Baselines*
 
-- **Research areas:** JEPA · self-supervised learning · representation learning · multimodal and temporal modeling · performance forecasting
-- Ongoing research. Not yet published and not a production system.
+- **What it does:** forecasts seven next-day wellness answers, such as readiness, fatigue and sleep, from past wellness reports and training load
+- **Data:** two public datasets, SoccerMon (50 elite female footballers) and PMData (16 adults)
+- **Result:** about 4% lower error than each athlete's 7-day median on both datasets, but no detectable gain over tuned personal baselines; Elastic Net, a simpler model, did better on SoccerMon
+- **Takeaway:** learned models should be judged against tuned personal baselines, not only simple ones
+- **My role:** data curation (third of eight authors)
+
+Submitted to a journal in December 2026. Not yet peer reviewed.
+
+`JEPA` `Self-supervised learning` `Time-series forecasting` `Python`
+
+[Code and results](https://github.com/thirukkavallurupavankumar123/athlete-wellness-jepa) · [Zenodo archive](https://doi.org/10.5281/zenodo.25444245)
 
 ## Achievements
 
@@ -86,7 +95,7 @@ The goal is to learn how training load, wellness data, and wearable signals rela
 | :---: | :--- | :--- |
 | 🥈 | **2nd Place, TechSynapse National Hackathon** | March 2026, with DeciLess AI (built as SocraticAI) |
 | 🛠️ | **NYXORA MREM Hackathon 2026** | Participated with GigShield |
-| 🔬 | **SYNTH research project** | Ongoing work on JEPA-based multimodal world models |
+| 🔬 | **Research co-author** | Athlete wellness forecasting with JEPA; manuscript submitted December 2026 |
 
 ## Certifications & Learning
 
@@ -97,17 +106,13 @@ The goal is to learn how training load, wellness data, and wearable signals rela
 **In progress**
 - Go language: Go Handbook, followed by *Effective Go*
 - Backend concepts: Backend Engineering Handbook, implemented in Go
-- Data Structures & Algorithms in Java
+- Data Structures & Algorithms in Go
 
 ## GitHub Statistics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Srujan-Prabhu-I&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" height="165" alt="GitHub stats for Srujan-Prabhu-I" />
   <img src="https://streak-stats.demolab.com?user=Srujan-Prabhu-I&theme=github-dark-blue&hide_border=true&background=0d1117" height="165" alt="GitHub contribution streak for Srujan-Prabhu-I" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Srujan-Prabhu-I&theme=github-compact&hide_border=true&bg_color=0d1117" width="100%" alt="Contribution activity graph for Srujan-Prabhu-I" />
 </p>
 
 ## Connect With Me
