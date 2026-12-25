@@ -29,7 +29,7 @@
 | **Go** | Learning the language in depth and applying it to backend concepts and projects |
 | **DSA in Go** | Following a structured plan: problem-solving, re-solves, and contests |
 | **Backend systems** | APIs, databases, networking, concurrency, and reliability |
-| **Flagship project** <br/><sub>planned</sub> | A webhook delivery platform in Go: accepts events, saves them in PostgreSQL, and keeps retrying until each one is delivered, even after crashes |
+| **Flagship project** <br/><sub>planned</sub> | A webhook delivery platform in Go: accepts events, saves them in PostgreSQL, and retries failed deliveries, even after crashes |
 
 ## Technical Skills
 
@@ -42,13 +42,6 @@
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,linux,vercel&theme=dark" height="40" alt="Git, GitHub, Linux, Vercel" /> | Git · GitHub · Linux · pgAdmin · Vercel · Jupyter Notebook |
 
 ## Featured Projects
-
-### DeciLess AI
-**Adaptive AI tutor for Data Structures & Algorithms.** It guides students to understand concepts step by step instead of handing out answers. Originally built as **SocraticAI**.
-
-> 🥈 **2nd Place, TechSynapse National Hackathon (March 2026)**
-
-[Repository](https://github.com/Srujan-Prabhu-I/Deciless-AI) · [Live Demo](https://deciless-ai.vercel.app) · [Original SocraticAI repo](https://github.com/Srujan-Prabhu-I/socratic-ai)
 
 ### SyK AI
 **ChatGPT-style AI chat application.**
@@ -93,7 +86,7 @@ Submitted to a journal in December 2026. Not yet peer reviewed.
 
 | | Achievement | Details |
 | :---: | :--- | :--- |
-| 🥈 | **2nd Place, TechSynapse National Hackathon** | March 2026, with DeciLess AI (built as SocraticAI) |
+| 🥈 | **2nd Place, TechSynapse National Hackathon** | March 2026 |
 | 🛠️ | **NYXORA MREM Hackathon 2026** | Participated with GigShield |
 | 🔬 | **Research co-author** | Athlete wellness forecasting with JEPA; manuscript submitted December 2026 |
 
