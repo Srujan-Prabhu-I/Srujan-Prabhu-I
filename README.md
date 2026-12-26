@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,100:1e3a5f&height=170&text=Srujan%20Prabhu%20I&fontSize=46&fontColor=e6edf3&fontAlignY=40&desc=Backend%20Engineering%20and%20DSA%20in%20Go&descSize=16&descAlignY=65" width="100%" alt="Srujan Prabhu I — Backend Engineering and DSA in Go" />
+  <img src="assets/banner.png" width="100%" alt="Srujan Prabhu I, Backend Developer. Building reliable systems in Go." />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Hyderabad%2C%20India-0d1117?style=flat-square&logo=googlemaps&logoColor=white" alt="Location: Hyderabad, India" />
-  <img src="https://img.shields.io/badge/B.Tech%20CSE%20(Data%20Science)-3rd%20Year-1e3a5f?style=flat-square" alt="B.Tech CSE (Data Science), 3rd Year" />
+  <img src="https://img.shields.io/badge/B.Tech%20CSE%20(Data%20Science)-Class%20of%202028-1e3a5f?style=flat-square" alt="B.Tech CSE (Data Science), Class of 2028" />
   <img src="https://img.shields.io/badge/Open%20to-Backend%20%2F%20SWE%20Internships-2ea043?style=flat-square" alt="Open to Backend / SWE Internships" />
 </p>
 
 <p align="center">
-  <b>Computer Science student focused on backend engineering in Go,<br/>building practical software systems and strengthening computer science fundamentals.</b>
+  <b>Backend developer working in Go.<br/>I care about what happens when a server crashes, a request fails, or the same message arrives twice.</b>
 </p>
 
 ---
@@ -17,10 +17,10 @@
 ## About Me
 
 - 3rd-year **B.Tech in Computer Science (Data Science)** at **Geethanjali College of Engineering and Technology**, Hyderabad.
-- Working toward becoming a **backend engineer**. I'm learning **Go** and using it for everything: backend projects, DSA and low-level design.
+- Focused on **backend engineering**. I'm learning **Go** and using it for everything: backend projects, DSA and low-level design.
 - I care about building **reliable, scalable, production-quality** systems: clean APIs, solid data models, and the design decisions behind them.
 - I'm also a co-author on **AI/ML research** that tests a self-supervised model (JEPA) for forecasting athlete wellness.
-- Looking for **software engineering and backend engineering internships**.
+- Looking for **backend internships and roles**, especially at **startups** where I can own real work.
 
 ## Current Focus
 
