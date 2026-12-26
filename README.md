@@ -112,7 +112,7 @@ Submitted to a journal in December 2026. Not yet peer reviewed.
 
 <p align="left">
   <a href="https://github.com/Srujan-Prabhu-I"><img src="https://img.shields.io/badge/GitHub-Srujan--Prabhu--I-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/srujan-prabhu-itukulapati-104511324/"><img src="https://img.shields.io/badge/LinkedIn-Srujan%20Prabhu%20Itukulapati-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/srujan-prabhu/"><img src="https://img.shields.io/badge/LinkedIn-Srujan%20Prabhu%20Itukulapati-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:i.srujanprabhu@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
