@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Srujan Prabhu I, Backend Developer. Building reliable systems in Go." />
+  <img src="assets/profile-banner.png" width="100%" alt="Srujan Prabhu I, Backend Developer. Building reliable systems in Go." />
 </p>
 
 <p align="center">
